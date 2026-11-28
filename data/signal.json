@@ -20,22 +20,22 @@
     "DXY: Netral (0.00%)",
     "Sentimen: Bearish (-1.00)"
   ],
-  "timestamp": "2026-11-28T08:34:36.714238",
-  "gold_price": 3654.54,
+  "timestamp": "2026-11-28T20:48:41.571203",
+  "gold_price": 3654.59,
   "macro_filters": {
-    "timestamp": "2026-11-28T08:34:36.711836",
+    "timestamp": "2026-11-28T20:48:41.569188",
     "composite": {
-      "score": 0.125,
+      "score": 0.058333333333333334,
       "signal": "NEUTRAL",
       "confidence": 0
     },
     "themes": {
       "Siklus Bisnis": {
-        "score": 0.0,
+        "score": -0.3333333333333333,
         "details": [
-          "Gold netral (0.31%)",
+          "Gold naik 2.77% -> Safe haven (Bearish)",
           "Unemployment stabil (4.1%)",
-          "Yield netral (-0.21%)"
+          "Yield netral (-0.61%)"
         ]
       },
       "Kebijakan Moneter": {
@@ -48,13 +48,13 @@
       "Nilai Tukar & Perdagangan": {
         "score": 0.0,
         "details": [
-          "DXY netral (0.50%)"
+          "DXY netral (0.38%)"
         ]
       },
       "Sentimen Risiko": {
         "score": 0.5,
         "details": [
-          "Volatilitas netral (ratio=0.77)",
+          "Volatilitas netral (ratio=0.79)",
           "Spread menyempit (Z=-1.4) -> Risk-On (Bullish)"
         ]
       },
