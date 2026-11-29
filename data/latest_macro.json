@@ -7,7 +7,7 @@
   "money_supply": 23532.8,
   "dxy_fred": 123.5978,
   "dxy": 104.01000213623047,
-  "xauusd": 3654.59083,
+  "xauusd": 3654.58188,
   "cpi_change_1d": 0.0,
   "cpi_change_5d": 0.0,
   "cpi_change_20d": 0.0,
@@ -17,7 +17,7 @@
   "dxy_change_1d": 0.0,
   "dxy_change_5d": 0.19266408085967246,
   "dxy_change_20d": 2.32169264626203,
-  "xauusd_change_1d": 0.002738001168900439,
-  "xauusd_change_5d": 2.7650047539971023,
-  "xauusd_change_20d": -11.597328074906866
+  "xauusd_change_1d": 0.0024930970067948977,
+  "xauusd_change_5d": 2.764753085113947,
+  "xauusd_change_20d": -11.597544570802176
 }
