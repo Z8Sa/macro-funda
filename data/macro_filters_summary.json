@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T21:12:33.079789",
+  "timestamp": "2026-11-30T09:14:43.193548",
   "composite": {
     "score": -0.008333333333333331,
     "signal": "NEUTRAL",
@@ -9,7 +9,7 @@
     "Siklus Bisnis": {
       "score": -0.6666666666666666,
       "details": [
-        "Gold naik 3.02% -> Safe haven (Bearish)",
+        "Gold naik 3.03% -> Safe haven (Bearish)",
         "Unemployment stabil (4.1%)",
         "Yield turun -2.61% -> Ekonomi lemah (Bearish)"
       ]
@@ -24,7 +24,7 @@
     "Nilai Tukar & Perdagangan": {
       "score": 0.0,
       "details": [
-        "DXY netral (0.30%)"
+        "DXY netral (0.45%)"
       ]
     },
     "Sentimen Risiko": {
