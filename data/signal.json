@@ -7,9 +7,9 @@
     "fed_rate_ma": 3.88,
     "cpi": 337.48,
     "cpi_change": null,
-    "dxy": 104.7,
-    "dxy_change": -0.02,
-    "treasury_10y": 4.93,
+    "dxy": 104.84,
+    "dxy_change": null,
+    "treasury_10y": 5.06,
     "treasury_change": null,
     "unemployment": 4.1,
     "sentiment_score": -1.0
@@ -17,25 +17,25 @@
   "components_detail": [
     "Fed Rate: Bearish",
     "CPI: Netral (0.00%)",
-    "DXY: Netral (-0.02%)",
+    "DXY: Netral (0.00%)",
     "Sentimen: Bearish (-1.00)"
   ],
-  "timestamp": "2026-12-02T11:39:57.142296",
-  "gold_price": 3632.2,
+  "timestamp": "2026-12-02T22:14:01.554624",
+  "gold_price": 3661.11,
   "macro_filters": {
-    "timestamp": "2026-12-02T11:39:57.139060",
+    "timestamp": "2026-12-02T22:14:01.552303",
     "composite": {
-      "score": 0.058333333333333334,
+      "score": 0.0,
       "signal": "NEUTRAL",
       "confidence": 0
     },
     "themes": {
       "Siklus Bisnis": {
-        "score": -0.3333333333333333,
+        "score": 0.0,
         "details": [
-          "Gold netral (-0.61%)",
+          "Gold netral (0.18%)",
           "Unemployment stabil (4.1%)",
-          "Yield turun -3.33% -> Ekonomi lemah (Bearish)"
+          "Yield netral (-1.75%)"
         ]
       },
       "Kebijakan Moneter": {
@@ -48,14 +48,14 @@
       "Nilai Tukar & Perdagangan": {
         "score": 0.0,
         "details": [
-          "DXY netral (0.78%)"
+          "DXY netral (0.84%)"
         ]
       },
       "Sentimen Risiko": {
-        "score": 0.5,
+        "score": 0.0,
         "details": [
           "Volatilitas netral (ratio=0.76)",
-          "Spread menyempit (Z=-0.8) -> Risk-On (Bullish)"
+          "Spread netral (Z=0.2)"
         ]
       },
       "Pasar Tenaga Kerja": {
@@ -65,9 +65,9 @@
         ]
       },
       "Kredit & Likuiditas": {
-        "score": 0.5,
+        "score": 0.0,
         "details": [
-          "Spread menyempit (Z=-0.8) -> Likuiditas baik (Bullish)",
+          "Spread netral (1.18%)",
           "M2 YoY netral (4.06%)"
         ]
       }
