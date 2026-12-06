@@ -20,12 +20,12 @@
     "DXY: Netral (0.00%)",
     "Sentimen: Bearish (-1.00)"
   ],
-  "timestamp": "2026-12-06T08:22:38.923055",
-  "gold_price": 3790.54,
+  "timestamp": "2026-12-06T21:09:20.720285",
+  "gold_price": 3793.93,
   "macro_filters": {
-    "timestamp": "2026-12-06T08:22:38.921569",
+    "timestamp": "2026-12-06T21:09:20.718807",
     "composite": {
-      "score": -0.06666666666666667,
+      "score": -0.19166666666666665,
       "signal": "NEUTRAL",
       "confidence": 0
     },
@@ -33,9 +33,9 @@
       "Siklus Bisnis": {
         "score": -0.3333333333333333,
         "details": [
-          "Gold naik 4.79% -> Safe haven (Bearish)",
+          "Gold naik 3.57% -> Safe haven (Bearish)",
           "Unemployment stabil (4.0%)",
-          "Yield netral (-0.78%)"
+          "Yield netral (-0.39%)"
         ]
       },
       "Kebijakan Moneter": {
@@ -48,14 +48,14 @@
       "Nilai Tukar & Perdagangan": {
         "score": 0.0,
         "details": [
-          "DXY netral (0.68%)"
+          "DXY netral (0.61%)"
         ]
       },
       "Sentimen Risiko": {
-        "score": 0.0,
+        "score": -0.5,
         "details": [
           "Volatilitas netral (ratio=0.75)",
-          "Spread netral (Z=0.5)"
+          "Spread melebar (Z=0.5) -> Risk-Off (Bearish)"
         ]
       },
       "Pasar Tenaga Kerja": {
@@ -65,9 +65,9 @@
         ]
       },
       "Kredit & Likuiditas": {
-        "score": 0.0,
+        "score": -0.5,
         "details": [
-          "Spread netral (1.20%)",
+          "Spread melebar (Z=0.5) -> Risk-Off (Bearish)",
           "M2 YoY netral (4.06%)"
         ]
       }
