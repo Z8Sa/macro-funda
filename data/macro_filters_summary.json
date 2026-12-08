@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-07T09:13:41.787226",
+  "timestamp": "2026-12-08T02:51:49.424956",
   "composite": {
-    "score": -0.19166666666666665,
+    "score": 0.075,
     "signal": "NEUTRAL",
     "confidence": 0
   },
   "themes": {
     "Siklus Bisnis": {
-      "score": -0.3333333333333333,
+      "score": 0.0,
       "details": [
-        "Gold naik 3.48% -> Safe haven (Bearish)",
+        "Gold netral (0.37%)",
         "Unemployment stabil (4.0%)",
-        "Yield netral (-0.39%)"
+        "Yield netral (-1.18%)"
       ]
     },
     "Kebijakan Moneter": {
@@ -24,14 +24,14 @@
     "Nilai Tukar & Perdagangan": {
       "score": 0.0,
       "details": [
-        "DXY netral (0.42%)"
+        "DXY netral (0.41%)"
       ]
     },
     "Sentimen Risiko": {
-      "score": -0.5,
+      "score": 0.5,
       "details": [
-        "Volatilitas netral (ratio=0.75)",
-        "Spread melebar (Z=0.5) -> Risk-Off (Bearish)"
+        "Volatilitas rendah (ratio=0.64) -> Risk-On (Bullish)",
+        "Spread netral (Z=-0.0)"
       ]
     },
     "Pasar Tenaga Kerja": {
@@ -41,10 +41,10 @@
       ]
     },
     "Kredit & Likuiditas": {
-      "score": -0.5,
+      "score": 0.0,
       "details": [
-        "Spread melebar (Z=0.5) -> Risk-Off (Bearish)",
-        "M2 YoY netral (4.06%)"
+        "Spread netral (1.13%)",
+        "M2 YoY netral (3.54%)"
       ]
     }
   }
