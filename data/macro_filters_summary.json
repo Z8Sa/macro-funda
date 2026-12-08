@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T02:51:49.424956",
+  "timestamp": "2026-12-08T11:29:11.561484",
   "composite": {
     "score": 0.075,
     "signal": "NEUTRAL",
@@ -9,7 +9,7 @@
     "Siklus Bisnis": {
       "score": 0.0,
       "details": [
-        "Gold netral (0.37%)",
+        "Gold netral (0.63%)",
         "Unemployment stabil (4.0%)",
         "Yield netral (-1.18%)"
       ]
@@ -24,7 +24,7 @@
     "Nilai Tukar & Perdagangan": {
       "score": 0.0,
       "details": [
-        "DXY netral (0.41%)"
+        "DXY netral (0.46%)"
       ]
     },
     "Sentimen Risiko": {
