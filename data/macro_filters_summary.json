@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T11:29:11.561484",
+  "timestamp": "2026-12-08T23:58:13.940101",
   "composite": {
     "score": 0.075,
     "signal": "NEUTRAL",
@@ -9,9 +9,9 @@
     "Siklus Bisnis": {
       "score": 0.0,
       "details": [
-        "Gold netral (0.63%)",
+        "Gold netral (-0.84%)",
         "Unemployment stabil (4.0%)",
-        "Yield netral (-1.18%)"
+        "Yield netral (-0.60%)"
       ]
     },
     "Kebijakan Moneter": {
@@ -24,13 +24,13 @@
     "Nilai Tukar & Perdagangan": {
       "score": 0.0,
       "details": [
-        "DXY netral (0.46%)"
+        "DXY netral (0.40%)"
       ]
     },
     "Sentimen Risiko": {
       "score": 0.5,
       "details": [
-        "Volatilitas rendah (ratio=0.64) -> Risk-On (Bullish)",
+        "Volatilitas rendah (ratio=0.65) -> Risk-On (Bullish)",
         "Spread netral (Z=-0.0)"
       ]
     },
