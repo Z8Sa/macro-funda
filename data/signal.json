@@ -1,14 +1,14 @@
 {
-  "signal": "SELL",
-  "confidence": 50.0,
-  "total_score": -2,
+  "signal": "STRONG SELL",
+  "confidence": 75.0,
+  "total_score": -3,
   "components": {
     "fed_rate": 3.88,
     "fed_rate_ma": 3.88,
-    "cpi": 337.48,
+    "cpi": 337.2,
     "cpi_change": null,
-    "dxy": 104.66,
-    "dxy_change": null,
+    "dxy": 105.29,
+    "dxy_change": 0.62,
     "treasury_10y": 5.01,
     "treasury_change": null,
     "unemployment": 4.0,
@@ -17,13 +17,13 @@
   "components_detail": [
     "Fed Rate: Bearish",
     "CPI: Netral (0.00%)",
-    "DXY: Netral (0.00%)",
+    "DXY: Bearish (menguat 0.62%)",
     "Sentimen: Bearish (-1.00)"
   ],
-  "timestamp": "2026-12-10T03:59:20.835819",
-  "gold_price": 3776.79,
+  "timestamp": "2026-12-10T14:56:29.159349",
+  "gold_price": 3774.51,
   "macro_filters": {
-    "timestamp": "2026-12-10T03:59:20.833365",
+    "timestamp": "2026-12-10T14:56:29.156939",
     "composite": {
       "score": 0.075,
       "signal": "NEUTRAL",
@@ -33,7 +33,7 @@
       "Siklus Bisnis": {
         "score": 0.0,
         "details": [
-          "Gold netral (-0.36%)",
+          "Gold netral (-0.42%)",
           "Unemployment stabil (4.0%)",
           "Yield netral (1.83%)"
         ]
@@ -48,7 +48,7 @@
       "Nilai Tukar & Perdagangan": {
         "score": 0.0,
         "details": [
-          "DXY netral (0.27%)"
+          "DXY netral (0.85%)"
         ]
       },
       "Sentimen Risiko": {
