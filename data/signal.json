@@ -7,8 +7,8 @@
     "fed_rate_ma": 3.88,
     "cpi": 337.2,
     "cpi_change": null,
-    "dxy": 105.57,
-    "dxy_change": -0.1,
+    "dxy": 105.43,
+    "dxy_change": -0.22,
     "treasury_10y": 4.92,
     "treasury_change": null,
     "unemployment": 4.0,
@@ -17,15 +17,15 @@
   "components_detail": [
     "Fed Rate: Bearish",
     "CPI: Netral (0.00%)",
-    "DXY: Netral (-0.10%)",
+    "DXY: Netral (-0.22%)",
     "Sentimen: Bearish (-1.00)"
   ],
-  "timestamp": "2026-12-11T06:28:12.323402",
-  "gold_price": 3651.31,
+  "timestamp": "2026-12-11T15:57:05.315500",
+  "gold_price": 3698.59,
   "macro_filters": {
-    "timestamp": "2026-12-11T06:28:12.322116",
+    "timestamp": "2026-12-11T15:57:05.312801",
     "composite": {
-      "score": -0.008333333333333345,
+      "score": 0.19166666666666665,
       "signal": "NEUTRAL",
       "confidence": 0
     },
@@ -33,7 +33,7 @@
       "Siklus Bisnis": {
         "score": 0.3333333333333333,
         "details": [
-          "Gold turun -3.75% -> Risk-On (Bullish)",
+          "Gold turun -2.50% -> Risk-On (Bullish)",
           "Unemployment stabil (4.0%)",
           "Yield netral (0.00%)"
         ]
@@ -46,9 +46,9 @@
         ]
       },
       "Nilai Tukar & Perdagangan": {
-        "score": -1.0,
+        "score": 0.0,
         "details": [
-          "DXY naik 1.01% -> Dolar menguat (Bearish)"
+          "DXY netral (0.89%)"
         ]
       },
       "Sentimen Risiko": {
