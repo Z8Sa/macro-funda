@@ -1,15 +1,15 @@
 {
-  "signal": "STRONG SELL",
-  "confidence": 75.0,
-  "total_score": -3,
+  "signal": "SELL",
+  "confidence": 50.0,
+  "total_score": -2,
   "components": {
     "fed_rate": 3.88,
     "fed_rate_ma": 3.88,
     "cpi": 337.2,
     "cpi_change": null,
-    "dxy": 105.88,
-    "dxy_change": 0.35,
-    "treasury_10y": 4.93,
+    "dxy": 105.95,
+    "dxy_change": 0.03,
+    "treasury_10y": 4.88,
     "treasury_change": null,
     "unemployment": 4.0,
     "sentiment_score": -1.0
@@ -17,25 +17,25 @@
   "components_detail": [
     "Fed Rate: Bearish",
     "CPI: Netral (0.00%)",
-    "DXY: Bearish (menguat 0.35%)",
+    "DXY: Netral (0.03%)",
     "Sentimen: Bearish (-1.00)"
   ],
-  "timestamp": "2026-12-14T15:01:52.419869",
-  "gold_price": 3685.89,
+  "timestamp": "2026-12-15T10:40:14.506890",
+  "gold_price": 3700.11,
   "macro_filters": {
-    "timestamp": "2026-12-14T15:01:52.417375",
+    "timestamp": "2026-12-15T10:40:14.503033",
     "composite": {
-      "score": -0.008333333333333345,
+      "score": -0.07500000000000001,
       "signal": "NEUTRAL",
       "confidence": 0
     },
     "themes": {
       "Siklus Bisnis": {
-        "score": 0.3333333333333333,
+        "score": 0.0,
         "details": [
-          "Gold turun -2.72% -> Risk-On (Bullish)",
+          "Gold netral (0.05%)",
           "Unemployment stabil (4.0%)",
-          "Yield netral (0.41%)"
+          "Yield netral (0.62%)"
         ]
       },
       "Kebijakan Moneter": {
@@ -48,14 +48,14 @@
       "Nilai Tukar & Perdagangan": {
         "score": -1.0,
         "details": [
-          "DXY naik 1.07% -> Dolar menguat (Bearish)"
+          "DXY naik 1.03% -> Dolar menguat (Bearish)"
         ]
       },
       "Sentimen Risiko": {
         "score": 0.5,
         "details": [
-          "Volatilitas netral (ratio=0.75)",
-          "Spread menyempit (Z=-0.7) -> Risk-On (Bullish)"
+          "Volatilitas netral (ratio=0.79)",
+          "Spread menyempit (Z=-1.1) -> Risk-On (Bullish)"
         ]
       },
       "Pasar Tenaga Kerja": {
@@ -67,7 +67,7 @@
       "Kredit & Likuiditas": {
         "score": 0.5,
         "details": [
-          "Spread menyempit (Z=-0.7) -> Likuiditas baik (Bullish)",
+          "Spread menyempit (Z=-1.1) -> Likuiditas baik (Bullish)",
           "M2 YoY netral (3.54%)"
         ]
       }
