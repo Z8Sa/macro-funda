@@ -1,14 +1,14 @@
 {
   "signal": "SELL",
-  "confidence": 50.0,
-  "total_score": -2,
+  "confidence": 25.0,
+  "total_score": -1,
   "components": {
     "fed_rate": 3.88,
     "fed_rate_ma": 3.88,
     "cpi": 337.2,
     "cpi_change": null,
-    "dxy": 106.47,
-    "dxy_change": -0.14,
+    "dxy": 106.18,
+    "dxy_change": -0.42,
     "treasury_10y": 4.84,
     "treasury_change": null,
     "unemployment": 4.0,
@@ -17,23 +17,23 @@
   "components_detail": [
     "Fed Rate: Bearish",
     "CPI: Netral (0.00%)",
-    "DXY: Netral (-0.14%)",
+    "DXY: Bullish (melemah -0.42%)",
     "Sentimen: Bearish (-1.00)"
   ],
-  "timestamp": "2026-12-17T06:46:36.722571",
-  "gold_price": 3680.73,
+  "timestamp": "2026-12-17T18:16:10.656157",
+  "gold_price": 3714.23,
   "macro_filters": {
-    "timestamp": "2026-12-17T06:46:36.613276",
+    "timestamp": "2026-12-17T18:16:10.652815",
     "composite": {
-      "score": -0.07500000000000001,
+      "score": -0.14166666666666666,
       "signal": "NEUTRAL",
       "confidence": 0
     },
     "themes": {
       "Siklus Bisnis": {
-        "score": 0.0,
+        "score": -0.3333333333333333,
         "details": [
-          "Gold turun -1.31% -> Risk-On (Bullish)",
+          "Gold netral (-0.41%)",
           "Unemployment stabil (4.0%)",
           "Yield turun -2.02% -> Ekonomi lemah (Bearish)"
         ]
@@ -48,7 +48,7 @@
       "Nilai Tukar & Perdagangan": {
         "score": -1.0,
         "details": [
-          "DXY naik 1.27% -> Dolar menguat (Bearish)"
+          "DXY naik 1.00% -> Dolar menguat (Bearish)"
         ]
       },
       "Sentimen Risiko": {
