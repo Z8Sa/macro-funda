@@ -20,10 +20,10 @@
     "DXY: Netral (0.00%)",
     "Sentimen: Bearish (-1.00)"
   ],
-  "timestamp": "2026-12-19T05:50:09.271184",
-  "gold_price": 3654.05,
+  "timestamp": "2026-12-19T17:29:50.710345",
+  "gold_price": 3654.01,
   "macro_filters": {
-    "timestamp": "2026-12-19T05:50:09.266310",
+    "timestamp": "2026-12-19T17:29:50.708579",
     "composite": {
       "score": 0.0,
       "signal": "NEUTRAL",
