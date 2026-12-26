@@ -20,10 +20,10 @@
     "DXY: Netral (0.00%)",
     "Sentimen: Bearish (-1.00)"
   ],
-  "timestamp": "2026-12-25T19:14:49.559741",
-  "gold_price": 3639.68,
+  "timestamp": "2026-12-26T06:52:44.179956",
+  "gold_price": 3639.79,
   "macro_filters": {
-    "timestamp": "2026-12-25T19:14:49.557128",
+    "timestamp": "2026-12-26T06:52:44.177418",
     "composite": {
       "score": -0.125,
       "signal": "NEUTRAL",
@@ -33,7 +33,7 @@
       "Siklus Bisnis": {
         "score": 0.0,
         "details": [
-          "Gold netral (-0.39%)",
+          "Gold netral (0.55%)",
           "Unemployment stabil (4.0%)",
           "Yield netral (0.20%)"
         ]
@@ -48,7 +48,7 @@
       "Nilai Tukar & Perdagangan": {
         "score": 0.0,
         "details": [
-          "DXY netral (0.29%)"
+          "DXY netral (0.23%)"
         ]
       },
       "Sentimen Risiko": {
