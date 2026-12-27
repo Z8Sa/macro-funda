@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "fed_funds_rate": 3.88,
   "cpi": 337.196,
   "unemployment": 4.0,
@@ -7,7 +7,7 @@
   "money_supply": 23623.4,
   "dxy_fred": 125.8799,
   "dxy": 106.05999755859375,
-  "xauusd": 3639.78904,
+  "xauusd": 3639.69929,
   "cpi_change_1d": 0.0,
   "cpi_change_5d": 0.0,
   "cpi_change_20d": 0.0,
@@ -15,9 +15,9 @@
   "treasury_10y_change_5d": 0.0,
   "treasury_10y_change_20d": 0.1996007984031989,
   "dxy_change_1d": 0.0,
-  "dxy_change_5d": -0.09420318393538185,
-  "dxy_change_20d": 1.1058112639099171,
-  "xauusd_change_1d": 0.005084619123874035,
-  "xauusd_change_5d": 0.545934743906229,
-  "xauusd_change_20d": -3.974750016155737
+  "dxy_change_5d": -0.04712378802204098,
+  "dxy_change_20d": 1.35703189719798,
+  "xauusd_change_1d": -0.0021028767587583097,
+  "xauusd_change_5d": 1.2082597946379225,
+  "xauusd_change_20d": -3.6464021185734663
 }
