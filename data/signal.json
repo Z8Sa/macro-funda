@@ -7,9 +7,9 @@
     "fed_rate_ma": 3.88,
     "cpi": 337.2,
     "cpi_change": null,
-    "dxy": 106.33,
-    "dxy_change": 0.25,
-    "treasury_10y": 5.02,
+    "dxy": 106.42,
+    "dxy_change": null,
+    "treasury_10y": 5.04,
     "treasury_change": null,
     "unemployment": 4.0,
     "sentiment_score": -1.0
@@ -17,25 +17,25 @@
   "components_detail": [
     "Fed Rate: Bearish",
     "CPI: Netral (0.00%)",
-    "DXY: Netral (0.25%)",
+    "DXY: Netral (0.00%)",
     "Sentimen: Bearish (-1.00)"
   ],
-  "timestamp": "2026-12-28T07:35:59.515007",
-  "gold_price": 3597.82,
+  "timestamp": "2026-12-28T23:15:12.670605",
+  "gold_price": 3595.14,
   "macro_filters": {
-    "timestamp": "2026-12-28T07:35:59.511072",
+    "timestamp": "2026-12-28T23:15:12.669334",
     "composite": {
-      "score": -0.125,
+      "score": 0.008333333333333331,
       "signal": "NEUTRAL",
       "confidence": 0
     },
     "themes": {
       "Siklus Bisnis": {
-        "score": 0.0,
+        "score": 0.6666666666666666,
         "details": [
-          "Gold netral (-0.35%)",
+          "Gold turun -1.15% -> Risk-On (Bullish)",
           "Unemployment stabil (4.0%)",
-          "Yield netral (0.20%)"
+          "Yield naik 2.44% -> Ekonomi kuat (Bullish)"
         ]
       },
       "Kebijakan Moneter": {
@@ -48,14 +48,14 @@
       "Nilai Tukar & Perdagangan": {
         "score": 0.0,
         "details": [
-          "DXY netral (0.34%)"
+          "DXY netral (0.35%)"
         ]
       },
       "Sentimen Risiko": {
         "score": -0.5,
         "details": [
-          "Volatilitas netral (ratio=0.78)",
-          "Spread melebar (Z=0.6) -> Risk-Off (Bearish)"
+          "Volatilitas netral (ratio=0.85)",
+          "Spread melebar (Z=0.8) -> Risk-Off (Bearish)"
         ]
       },
       "Pasar Tenaga Kerja": {
@@ -67,7 +67,7 @@
       "Kredit & Likuiditas": {
         "score": -0.5,
         "details": [
-          "Spread melebar (Z=0.6) -> Risk-Off (Bearish)",
+          "Spread melebar (Z=0.8) -> Risk-Off (Bearish)",
           "M2 YoY netral (3.94%)"
         ]
       }
