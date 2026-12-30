@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T20:40:38.514107",
+  "timestamp": "2026-12-30T07:29:34.553609",
   "composite": {
     "score": 0.008333333333333331,
     "signal": "NEUTRAL",
@@ -9,7 +9,7 @@
     "Siklus Bisnis": {
       "score": 0.6666666666666666,
       "details": [
-        "Gold turun -2.65% -> Risk-On (Bullish)",
+        "Gold turun -2.12% -> Risk-On (Bullish)",
         "Unemployment stabil (4.0%)",
         "Yield naik 2.23% -> Ekonomi kuat (Bullish)"
       ]
@@ -24,7 +24,7 @@
     "Nilai Tukar & Perdagangan": {
       "score": 0.0,
       "details": [
-        "DXY netral (0.64%)"
+        "DXY netral (0.62%)"
       ]
     },
     "Sentimen Risiko": {
